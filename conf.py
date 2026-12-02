@@ -106,6 +106,7 @@ html_context = {
         ('12.0', 'https://docs.oxid-esales.com/interfaces/graphql/en/12.0/'),
         ('13.0', 'https://docs.oxid-esales.com/interfaces/graphql/en/13.0/'),
         ('14.0', 'https://docs.oxid-esales.com/interfaces/graphql/en/14.0/'),
+        ('15.0-beta', 'https://docs.oxid-esales.com/interfaces/graphql/en/15.0-beta/'),
     ],
     'theme_logo_only': True,
     'show_sphinx': False,
