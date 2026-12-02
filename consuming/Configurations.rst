@@ -241,7 +241,7 @@ Use this query to get the list of all modules. You can use filter like ``title``
             "modules": [
                 {
                     "id": "oe_graphql_base",
-                    "version": "14.0.0",
+                    "version": "15.0.0-beta.1",
                     "title": "GraphQL Base",
                     "description": "<span>OXID GraphQL API Framework</span>",
                     "thumbnail": "logo.png",

@@ -59,7 +59,7 @@ In case you are updating your module from older version to newer, please pass fl
 
 .. code-block:: bash
 
-    composer require oxid-esales/graphql-base ^v14.0.0 --with-all-dependencies
+    composer require "oxid-esales/graphql-base:>=15.0.0-beta.1 <15.0.0-rc" --with-all-dependencies
     composer require oxid-esales/graphql-storefront ~v6.0.0 --with-all-dependencies
     composer require oxid-esales/graphql-configuration-access ^v4.1.0 --with-all-dependencies
     composer require oxid-esales/graphql-storefront-administration ^v5.0.0 --with-all-dependencies
