@@ -21,7 +21,7 @@ Interface Documentation
         architecture/index
         development/index
         consuming/index
-        GraphQL schema <https://oxid-esales.github.io/oxapi-documentation/15.0-beta>
+        GraphQL schema (with 7.6 modules) <https://oxid-esales.github.io/oxapi-documentation/15.0-beta>
         specification
         troubleshooting
         thirdpartypayments/index
